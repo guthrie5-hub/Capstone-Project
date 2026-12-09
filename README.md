@@ -24,7 +24,7 @@ python3 Capstone/integrated.py
 python3 Capstone/integrated.py --wacc 0.13
 ```
 
-Compare the base and stress results with [visible output](Capstone/visible-output.txt) and [stress output](Capstone/stress-output.txt). The WACC case is an AI-assisted sensitivity, not the required human-authored locked prediction. The command-line runner needs no network; the web app's GenAI route requires a Purdue API key, with a documented manual alternative. File dates and assumptions describe a historical research snapshot; the runner does not refresh prices. `Capstone/run.py` retains the earlier command-line interface.
+Compare the 10% base and 13% stress results with [visible output](Capstone/visible-output.txt) and [stress output](Capstone/stress-output.txt). The human-authored, pre-committed [12% changed-input result](Capstone/wacc-12-observed-output.txt) is recorded separately in the validation document. The command-line runner needs no network; the web app's GenAI route requires a Purdue API key, with a documented manual alternative. File dates and assumptions describe a historical research snapshot; the runner does not refresh prices. `Capstone/run.py` retains the earlier command-line interface.
 
 In the web app, the finance result appears under **Historical model outputs** and **Portfolio and system disposition**; the command-line snapshots are saved separately in the two output files above.
 
