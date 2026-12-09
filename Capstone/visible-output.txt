@@ -1,0 +1,9 @@
+Historical case; AI assisted development; education, not investment advice.
+Decision date: 2026-10-22 research snapshot; Adobe close 2026-09-24; ETF data downloaded 2026-10-22 through September 2026.
+Adobe value $328.09/share; saved close $238.93/share; WACC 10.00%; margin of safety 27.18% vs assumed 20% gate.
+ETF-only base VTI/VXUS/BND/SGOV: 30%/5%/0%/65%; gross 6.54%; volatility 5.47%; illustrative net 6.34% after 0.20% cost.
+Adobe gate: PASS — paper candidate only
+Illustrative overlay VTI/VXUS/BND/SGOV/ADBE: 25%/5%/0%/65%/5%
+The overlay transfers weight from VTI; VTI may already contain ADBE. Total look-through exposure is unknown.
+Overlay return, volatility, correlation, costs and mandate compliance are UNKNOWN; no post-overlay optimizer claim.
+ACTION: no funded trade; paper research only. SYSTEM: REVISE before decision use.

@@ -1,0 +1,15 @@
+AI announcement: Codex assisted with development, analysis and drafting; I own the analysis and decision. Education, not investment advice.
+
+# Committee memo — historical research, not a live trade
+
+**User and mandate:** A seven-year, long-only investment committee seeks at least 6.5% estimated annual gross return and at least 3% in SGOV. The original ETF universe is VTI, VXUS, BND and SGOV; a direct ADBE position is a proposed exception requiring committee approval. The optimizer minimizes historical estimated volatility on a five-percentage-point grid.
+
+**Action and ask:** Defer funded investments and approve only zero-capital research. Require a revised, independently reviewed system before decision use. For the historical research snapshot, screen a 5% direct Adobe paper candidate funded from VTI; do not infer that this proposal satisfies the mandate. The screen, 20% margin-of-safety threshold and 5% cap are project assumptions, not empirically calibrated investment rules or authorization to trade.
+
+The capstone web app includes a Purdue GenAI Studio filing-language component intended to check whether a public excerpt supports the model's GAAP/non-GAAP assumption. Its exact-quote and output-status guard is implemented, and human verification is required before a supported response can pass the evidence gate. A real API/manual interaction and validation are still pending; the AI component is not represented as validated.
+
+Adobe's FCFF model produces $328.09 per share at 10% assumed WACC, versus its saved September 24, 2026 close of $238.93. The difference divided by value is 27.18%, above the 20% screening threshold. The ETF-only optimizer, using monthly inputs through September 2026 downloaded October 22, gives VTI/VXUS/BND/SGOV 30/5/0/65%, 6.54% estimated gross annual return and 5.47% volatility. An illustrative 0.20 percentage-point annual cost reduces this to 6.34%; the original 6.50% objective is gross, while requiring 6.50% net is an additional proposed committee condition. The 5% overlay gives 25/5/0/65/5% for VTI/VXUS/BND/SGOV/ADBE; its expected return, volatility, full exposure to Adobe and compliance are unknown. VTI may already hold Adobe.
+
+At an illustrative 13% WACC, the value falls to $231.97, the margin is −3.00%, and the gate drops direct Adobe to 0%; the ETF-only base remains 30/5/0/65%. This is an assisted sensitivity, not a prediction or forecast. The funded action remains deferred in both cases.
+
+**Before reconsideration:** establish an approved security universe, current prices and data, a defensible ADBE return/covariance estimate and look-through holdings, actual costs, a supported net requirement, and independent validation. Monitor Adobe revenue and margins, price and valuation assumptions, look-through concentration, portfolio return estimates and costs. Withdraw the candidate when the screen fails; defer funded action if the mandate, data or interface cannot be verified. The current system does not optimize the overlay or establish suitability for a client.

@@ -1,0 +1,25 @@
+AI announcement: Codex assisted with development, analysis and drafting; I own the analysis and decision. Education, not investment advice.
+
+# A valuation screen is not a portfolio decision
+
+An investment committee can receive two persuasive outputs and still lack a decision-ready system. One model may estimate what a company is worth. Another may select a portfolio mix that satisfies a return target and a cash constraint. Putting those results on the same screen does not automatically make them compatible. The units, dates, assumptions and risks still have to connect.
+
+That is the problem this capstone prototype explores. It brings together an Adobe free-cash-flow valuation and a historical ETF allocation model for an investment committee deciding whether the combined process is ready to support an allocation. My recommendation is to defer funding, permit only zero-capital research and revise the system before decision use.
+
+The prototype begins with two separate pieces of prior work. The Adobe model estimates a value per share from projected free cash flow. The portfolio model uses monthly adjusted prices for VTI, VXUS, BND and SGOV to estimate historical returns and volatility, then searches long-only allocations in five-percentage-point increments. The portfolio objective is a 6.5% annual expected-return target with at least 3% in SGOV. The chosen research window ends in September 2026; it is not a forecast of what those assets will earn.
+
+The integration passes a material value from the corporate model into the portfolio screen. It compares Adobe's estimated value with a saved market price and calculates a margin of safety. If the margin clears an assumed 20% threshold, the prototype can show an illustrative direct Adobe paper position of up to 5%, funded by reducing VTI. If the gate fails, the direct paper position is zero. Those thresholds are judgmental project assumptions. They have not been calibrated from evidence, approved as an investment mandate, or used to authorize a trade.
+
+The historical base estimates a 30% VTI, 5% VXUS, 0% BND and 65% SGOV mix, with 6.54% gross annualized return and 5.47% annualized volatility. An assumed 0.20 percentage-point cost lowers the estimate to 6.34%. The original objective is gross; applying the same 6.5% hurdle after cost is an additional committee condition. These historical estimates are sensitive to the selected window and are not forecasts.
+
+The Adobe screen also shows why valuation is not portfolio return. At a 10% assumed discount rate, estimated value is $328.09 per share versus a saved September 24, 2026 close of $238.93. Raising the rate to 13% lowers value to $231.97 and changes the screen from a 5% paper candidate to zero; the ETF-only estimate does not change. The test shows gate behavior, not Adobe's future return, covariance or combined-portfolio risk.
+
+The source review found a material labeling problem: an earlier record described a 35% GAAP operating margin as management guidance. Adobe's September 2026 release gives a roughly 45% non-GAAP operating-margin assumption and roughly 22.5% GAAP tax assumption; it does not support 35% as a GAAP margin target. The 35% is now an unverified modeling assumption. A precise valuation can still rest on an unsupported input.
+
+The web app adds a generative-AI filing-language check. It classifies whether a public excerpt supports an assumption and must return an exact quote. The code rejects malformed responses and quotes absent from the text; a person must still check the source and classification. An unclear, contradicted or unreviewed claim blocks the direct Adobe paper candidate. This component cannot validate the cash-flow model or establish suitability. Its Purdue GenAI Studio interaction still needs to be run and documented before the component can be called validated.
+
+The project deliberately stops short of recommending a funded position. VTI may already own Adobe, so direct and indirect exposure could overlap. The system has no look-through holdings analysis, Adobe return estimate, covariance estimate, post-overlay optimization or verified transaction costs. It also uses source data with different dates: the Adobe close is from September 24, while the ETF dataset was downloaded October 22 and extends through September. Those dates and the data-provider reuse terms need review before public release or investment use.
+
+The committee decision is therefore simple: do not fund the proposed overlay. Keep the work in a paper-research setting while the team verifies aligned data, approves any direct-security exception, establishes total Adobe exposure, tests the AI evidence gate and independently reviews the combined system. If the valuation gate fails or those conditions cannot be verified, keep the direct position at zero and defer funded action. If the evidence improves, return to the committee with a fully specified portfolio test—not just a valuation output beside an allocation chart.
+
+Repository and video links: pending. This draft is not a public launch or investment recommendation.
