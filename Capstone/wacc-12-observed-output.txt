@@ -1,0 +1,13 @@
+Locked changed-input run: Adobe WACC 10% -> 12%
+Evidence source: screenshot supplied in chat; timestamp not visible.
+Displayed section: Historical model outputs (the lower portfolio/system disposition panel is not included in the screenshot).
+
+Adobe value: $257.25/share
+Saved ADBE close: $238.93/share (Sep 24, 2026)
+Valuation margin: 7.12% (assumed gate: 20%)
+ETF-only base return: 6.54% historical gross estimate
+ETF-only mix (VTI / VXUS / BND / SGOV): 30% / 5% / 0% / 65%
+Estimated annual volatility: 5.47%
+Illustrative cost stress: 6.34% after assumed 0.20 percentage-point cost
+
+App-logic implication: the 7.12% margin fails the 20% gate, so the direct ADBE paper weight is 0%. The screenshot does not show the effective paper mix or committee disposition; capture the full lower panel if available.
