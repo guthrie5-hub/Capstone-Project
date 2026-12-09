@@ -12,7 +12,11 @@ The earlier projects are preserved; [integrated.py](../Capstone/integrated.py) a
 
 **Immutable pre-run snapshot commit:** [c067926](https://github.com/guthrie5-hub/Capstone-Project/commit/c067926c3f283eb653288538541973518b409a88).
 
-**Actual output and comparison:** Pending; complete only after the 12% run. Record Adobe value, gate, ADBE paper weight, ETF-only mix, committee action, prediction match/mismatch, explanation, and decision effect.
+**Actual 12% output (from the screenshot supplied in chat):** Adobe value $257.25/share; saved close $238.93/share; valuation margin 7.12% versus the assumed 20% gate; ETF-only base return 6.54%; ETF-only weights VTI/VXUS/BND/SGOV = 30%/5%/0%/65%; estimated annual volatility 5.47%; illustrative net after assumed 0.20 percentage-point cost = 6.34%. The screenshot shows the Historical model outputs section only; it does not show the lower portfolio/system disposition panel.
+
+**Prediction comparison:** Adobe value decreases from the 10% baseline of $328.09 to $257.25 — matched. The margin falls from 27.18% to 7.12%, below the assumed 20% gate — gate prediction matched. Because the gate fails, the app's calculation sets the direct ADBE paper weight to 0%; this follows the displayed gate and current code, though the paper-weight panel is not visible in the supplied screenshot. The ETF-only mix remains 30%/5%/0%/65%, so the prediction that it would increase did not match. The committee action is not “sell”: the app's configured action remains defer funded investment, permit zero-capital research, and revise before decision use; there is no existing funded ADBE position or sell-order output. The supplied screenshot does not show that lower action panel.
+
+**Explanation / decision effect:** Increasing WACC from 10% to 12% lowers the discounted issuer value and margin of safety, so the direct-stock gate closes. The ETF optimizer does not use WACC, so its ETF-only weights stay unchanged. The scenario removes the ADBE paper candidate but does not authorize selling or change the no-funded-investment recommendation. Save a full-screen capture including the lower disposition panel when available.
 
 ## Evidence graph
 
@@ -57,7 +61,7 @@ AI challenge: Is the 35% GAAP operating margin actually management guidance? Ind
 
 ## Cold review and limitations
 
-Prior local automated checks are recorded above; an independent person has not yet completed a README-only cold run of this repaired version. A prior clean-copy rehearsal covered an earlier version only. Record a new reviewer, environment, command, elapsed time, first failure, response and output location after the independent run.
+Prior local automated checks are recorded above; an independent person has not yet completed a README-only cold run of this repaired version. The previous prior clean-copy rehearsal covered an earlier version only. Record a new reviewer, environment, command, elapsed time, first failure, response and output location after the independent run.
 
 The public course architecture specifies that capstone Edition A/B checkpoints and a submitted A-to-B comparison do not apply; the student's own editions are for personal comparison. The locked human-authored AI-off prediction, actual GenAI component run/validation, three capstone recordings, course-team repository access check and submission receipt remain outstanding. The separate fresh AI-closed 15-minute exercise is described in the Week 15 handout and is distinct from the locked submission record. Data licensing and private information require final human review; see [source and permissions review](../Capstone/source-permissions-review.md). FRED's BAA series is not used by this integrated calculation and must not be redistributed without checking the applicable terms.
 
