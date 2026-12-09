@@ -8,4 +8,4 @@
 
 This prediction is preserved as written. Do not revise it after seeing the result. The actual 12% scenario result, comparison, explanation, and decision effect will be added after the run.
 
-**Pre-run snapshot SHA:** To be recorded in a later commit that points to this commit.
+**Immutable pre-run snapshot commit:** `c067926c3f283eb653288538541973518b409a88`.
