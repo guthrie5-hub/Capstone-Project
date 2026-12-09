@@ -6,4 +6,4 @@
 
 **Validation status:** Component code is in place, but the student's API/manual run, returned model ID, preserved prompt/output, exact-quote guard result, and human source check are pending. Do not claim the required AI component is validated until those are recorded in [validation](validation.md). Codex-assisted development alone did not satisfy the capstone's in-system AI requirement.
 
-Guardrail: AI-generated statements require traceable sources and calculations; model agreement is not independent confirmation. The corrected 35% GAAP margin attribution is an unverified assumption, not company guidance. The [correlated-evidence challenge](shared-evidence-challenge.md) remains a hypothetical reasoning test, not evidence of an adversarial model run.
+Guardrail: AI-generated statements require traceable sources and calculations; model agreement is not independent confirmation. The corrected 35% GAAP margin attribution is an unverified assumption, not company guidance.
