@@ -83,7 +83,8 @@ if mode == 'Purdue GenAI Studio API':
             st.session_state['ai_raw_validated'] = raw_output
             st.rerun()
         except Exception as exc:
-            st.error(f'GenAI Studio request failed: {exc}. You may use the manual route and preserve the exact prompt, pasted response, and validation.')
+            error_message = str(exc).rstrip('.')
+            st.error(f'GenAI Studio request failed: {error_message}. You may use the manual route and preserve the exact prompt, pasted response, and validation.')
     raw_output = st.session_state.get('raw_ai_output', '')
     if raw_output:
         st.markdown('**Returned AI text**')
