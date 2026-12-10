@@ -20,6 +20,18 @@
 | Video 3 | [Investment-committee presentation](https://www.youtube.com/watch?v=pWNoOi4Xz-w) · [corrected text transcript](https://github.com/guthrie5-hub/Capstone-Project/blob/main/docs/transcript-video-3.txt) | 3:28; public link opened without sign-in. Index: 0:00 disclosure; 0:29 committee action; 0:48 ETF results; 1:26 valuation screen; 1:51 evidence check; 2:32 13% stress and 12% sensitivity; 3:03 conditions and ask. |
 | Optional project summary | [Launch post](https://github.com/guthrie5-hub/Capstone-Project/blob/main/docs/launch-post.md) | About 800 words; not a separate publication. |
 
+## Frozen-file checklist
+
+The final repository snapshot includes:
+
+- [x] README, dependency list, and empty-key example.
+- [x] Streamlit app, integrated runner, GenAI component, and reused issuer/portfolio source files with their required historical input.
+- [x] Saved 10% and 13% outputs and the documented 12% changed-input result.
+- [x] Decision memo and validation/AI-use record in Markdown.
+- [x] Three YouTube links and matching text transcripts.
+- [x] This manifest, including video duration, timestamp index, and logged-out access result.
+- [x] No temporary slide deck or obsolete recording/next-step drafts.
+
 ## Reproducibility and access
 
 A partner reports cloning the public repository, running the web app, and running both CLI commands on Ubuntu Linux (x86_64), Python 3.12.3, in a new `.venv` with `Capstone/requirements.txt` installed. The CLI commands exited successfully and matched the saved 10% and 13% outputs byte-for-byte. The partner's exact app command, settings, elapsed time, first response/error, and observed app output were not recorded. My documented CLI reruns also match both saved outputs. No separate test suite is claimed.
