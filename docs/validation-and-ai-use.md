@@ -41,9 +41,11 @@ The earlier projects are preserved; [integrated.py](../Capstone/integrated.py) a
 | Scenario / model | One controlled input, consistent variables downstream | WACC sensitivity changes DCF then gate; ETF estimates unchanged | Report separately; no claim of joint factor scenario |
 | Risk / covariance / cost | Post-overlay estimates and look-through required | No ADBE expected return, covariance, look-through or actual cost in engine | Unknown portfolio compliance; defer funding |
 
-## Cross-component test — pending
+## Cross-component test — observed
 
-**Test to perform:** Run the base WACC case with the issuer valuation gate passing, while the investment component's stated universe remains the four ETF sleeves and direct ADBE is an unapproved exception. Use the documented public excerpt that states an approximately 45% non-GAAP operating-margin target and test the separate claim that 35% is GAAP management guidance through the GenAI component. Record both the valuation result and the investment/system disposition. The test should establish whether the app exposes the conflict and keeps the committee action from authorizing a funded ADBE position. Save the actual inputs and screen/output after running; this test has not yet been performed.
+**Test setup:** At the requested 10% WACC base case, the Adobe valuation clears its assumed 20% gate (historical margin 27.18%), while the investment component's base universe remains VTI/VXUS/BND/SGOV and direct ADBE is an unapproved exception. The GenAI filing check returned `unclear` for the 35% GAAP-margin-as-guidance claim.
+
+**Observed disposition:** The paired app screenshots show an ETF-only mix of 30%/5%/0%/65%, an evidence-gated paper display of 30%/5%/0%/65%/0%, and committee action to defer funded investment, permit zero-capital research, and revise before decision use. Thus the issuer screen alone does not add ADBE to the portfolio; the unclear evidence result blocks the direct candidate, while the ETF base stays unchanged. This exposes the interface tension and prevents a funded recommendation. The WACC slider itself is not visible in the screenshots; the 10% setting is recorded from the run instructions and should be corrected if the app was set differently.
 
 ## Tests and independent challenge
 
@@ -55,7 +57,7 @@ AI challenge: Is the 35% GAAP operating margin actually management guidance? Ind
 
 **Date:** 2026-12-09 (screenshot supplied in chat; time not displayed). **Route/model:** Purdue GenAI Studio API, `gpt-oss:120b`. **Claim:** “Adobe FY2026 GAAP operating margin is 35% as management guidance.” **Output:** `unclear`; quote is empty; reason: “The excerpt mentions only non-GAAP operating margin (~45%) and GAAP tax rate, but provides no GAAP operating margin figure to support or contradict the 35% claim.” The app displayed the output and the human-review checkbox was checked; this indicates the response passed the app's schema/quote validation. An empty quote is allowed for `unclear`.
 
-**Challenge/correction:** The output was checked against the cited release. Its `unclear` classification is appropriate: the release states a ~45% non-GAAP margin, but does not give a 35% GAAP margin or establish that such a target is impossible. Correct the prior guidance attribution by treating 35% as an unverified modeling assumption, not management guidance. This distinction prevents the model from overstating what the excerpt proves. The exact generated prompt was not visible in the supplied screenshot; capture it from the app's **Exact prompt sent to the model** expander if the course record requires it. The WACC setting and lower disposition panel were also not visible in this screenshot, so the associated cross-component result remains pending direct capture.
+**Challenge/correction:** The output was checked against the cited release. Its `unclear` classification is appropriate: the release states a ~45% non-GAAP margin, but does not give a 35% GAAP margin or establish that such a target is impossible. Correct the prior guidance attribution by treating 35% as an unverified modeling assumption, not management guidance. This distinction prevents the model from overstating what the excerpt proves. The exact generated prompt was not visible in the supplied screenshot; capture it from the app's **Exact prompt sent to the model** expander if available for the course record.
 
 ## Exactly three failure-budget priorities
 
