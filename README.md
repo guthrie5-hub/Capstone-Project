@@ -19,7 +19,7 @@ python -m pip install -r Capstone/requirements.txt
 python -m streamlit run Capstone/app.py
 ```
 
-Windows PowerShell: replace the activation command above with `.venv\\Scripts\\Activate.ps1`.
+Windows PowerShell: replace the activation command above with `.venv\Scripts\Activate.ps1`.
 
 The app offers a Purdue GenAI Studio API route. Create a local key in the app or set `GENAI_API_KEY` in the shell; never commit a real key. If the API is unavailable, use the manual-output route and preserve the exact prompt, output, and guard/human-validation result in the validation record. The API model ID is editable and must be recorded as returned. The repository includes this app folder alongside `Project 1` and `Project 2`.
 
