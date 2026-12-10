@@ -53,7 +53,7 @@ def main():
     weights = case['overlay_weights']
     print('Historical case; AI assisted development; education, not investment advice.')
     print('Decision date: 2026-10-22 research snapshot; Adobe close 2026-09-24; ETF data downloaded 2026-10-22 through September 2026.')
-    print(f"Adobe value ${valuation['per_share']:.2f}/share; saved close ${adobe.MARKET_PRICE:.2f}/share; WACC {args.wacc:.2%}; margin of safety {gate['margin']:.2%} vs assumed {MARGIN_THRESHOLD:.0%} gate.")
+    print(f"Adobe value ${valuation['per_share']:.2f}/share; saved close ${case['price']:.2f}/share; WACC {args.wacc:.2%}; margin of safety {gate['margin']:.2%} vs assumed {MARGIN_THRESHOLD:.0%} gate.")
     base_weights = '/'.join(f"{base['weights'][s]:.0%}" for s in ('VTI', 'VXUS', 'BND', 'SGOV'))
     print(f"ETF-only base VTI/VXUS/BND/SGOV: {base_weights}; gross {base['return']:.2%}; volatility {base['volatility']:.2%}; illustrative net {base['return']-COST_STRESS:.2%} after {COST_STRESS:.2%} cost.")
     print('Adobe gate: ' + ('PASS — paper candidate only' if gate['eligible'] else 'FAIL — no direct Adobe candidate'))
