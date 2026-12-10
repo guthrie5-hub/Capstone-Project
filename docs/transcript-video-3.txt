@@ -1,0 +1,13 @@
+Capstone Video 3 — Transcript
+
+Codex assisted with development, analysis, and drafting. I used Purdue GenAI Studio to check whether Adobe's public filing supports the claim that a 35% GAAP operating margin was management guidance. I own the analysis and decision, and this is education, not investment advice.
+
+Committee members, I recommend no funded trade. I ask you to allow zero-capital research and require the system to be revised before use.
+
+The historical ETF-only base is 30% VTI, 5% VXUS, 0% BND, and 65% SGOV. It estimates a 6.54% gross annualized return and a 5.47% volatility. An assumed 0.20 percentage-point cost reduces the estimate to 6.34%. The original 6.5% objective is gross. Holding the portfolio to 6.5% net would be a separate committee condition.
+
+At 10% assumed WACC, Adobe's estimated value is $328.09 per share versus a saved $238.93 price. The 27.18% margin clears the assumed 20% screen and displays a 5% paper candidate funded from VTI. That screen is not an Adobe return forecast, and the overlay's return, risk, and full Adobe exposure have not been calculated. The live evidence check returned unclear for the claim that 35% was GAAP management guidance. Adobe's release gives an approximately 45% non-GAAP margin and does not establish that GAAP target. I treat 35% as an unverified assumption. In the documented cross-component test, that unclear evidence blocks the direct Adobe candidate. So the display remains at zero direct ADBE and the system says no funded trade, paper research only, revise before decision use.
+
+The stress test reinforces the need for caution. At 13% WACC, Adobe's estimated value is $231.97. The margin is -3% and the direct candidate is zero. At 12%, the value is $257.25 and the margin is 7.12%, also below the assumed gate. The ETF-only mix does not change across the issuer scenarios.
+
+Before reconsidering funding, I need aligned current data, an approved security universe, look-through holdings, defensible Adobe risk and return estimates, actual costs, and independent review of the combined process. If those conditions cannot be verified, the committee should keep funded investment deferred. This is my recommendation and my ask.

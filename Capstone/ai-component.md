@@ -4,6 +4,6 @@
 
 **Access:** [Purdue GenAI Studio chat-completions API](https://docs.rcac.purdue.edu/services/genai/api/) using `GENAI_API_KEY`; the app also supports a manual AI-output route when the API is unavailable. Keys are entered in the page or set locally and must never be committed. The model ID is editable because availability changes; record the returned ID and date for the actual run.
 
-**Validation status:** The API returned `unclear` using `gpt-oss:120b` on 2026-12-09, and the human-review box was checked. The record is in [validation](../docs/validation-and-ai-use.md). Paired screenshots show the lower disposition and evidence-gated 0% ADBE weight; the user confirmed the run used 10% WACC. The exact prompt can be copied from the app expander if needed. Codex-assisted development alone did not satisfy the capstone's in-system AI requirement.
+**Validation status:** The documented December 9, 2026 API run used `gpt-oss:120b`, returned `unclear`, and passed the status guard; the human-review box was checked and the source was examined. The exact generated prompt was not retained; the claim, excerpt, response, and human-review result are recorded in the [validation record](../docs/validation-and-ai-use.md). Codex-assisted development alone does not satisfy the in-system AI requirement.
 
 Guardrail: AI-generated statements require traceable sources and calculations; model agreement is not independent confirmation. The corrected 35% GAAP margin attribution is an unverified assumption, not company guidance.

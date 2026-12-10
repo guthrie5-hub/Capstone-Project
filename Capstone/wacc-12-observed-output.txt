@@ -1,6 +1,6 @@
 Locked changed-input run: Adobe WACC 10% -> 12%
-Evidence source: screenshot supplied in chat; timestamp not visible.
-Displayed section: Historical model outputs (the lower portfolio/system disposition panel is not included in the screenshot).
+Evidence source: screenshots supplied in chat; timestamp and WACC control are not visible. User identifies the screenshots as part of the 12% run.
+Displayed sections across screenshots: Historical model outputs; returned AI text; portfolio and system disposition.
 
 Adobe value: $257.25/share
 Saved ADBE close: $238.93/share (Sep 24, 2026)
@@ -10,4 +10,17 @@ ETF-only mix (VTI / VXUS / BND / SGOV): 30% / 5% / 0% / 65%
 Estimated annual volatility: 5.47%
 Illustrative cost stress: 6.34% after assumed 0.20 percentage-point cost
 
-App-logic implication: the 7.12% margin fails the 20% gate, so the direct ADBE paper weight is 0%. The screenshot does not show the effective paper mix or committee disposition; capture the full lower panel if available.
+Filing-language check:
+Claim: Adobe FY2026 GAAP operating margin is 35% as management guidance.
+Model: gpt-oss:120b
+Status: unclear
+Quoted evidence: “non-GAAP operating margin of ~45.0%”
+Reason: The excerpt only provides a non-GAAP operating margin estimate and does not state any GAAP operating margin figure, so it neither confirms nor contradicts the 35% GAAP margin claim.
+Human validation: The screenshot shows the human-review checkbox checked. The cited release does not state a 35% GAAP operating-margin target; treat 35% as an unverified modeling assumption.
+
+Portfolio and system disposition:
+ETF-only base mix (VTI / VXUS / BND / SGOV): 30% / 5% / 0% / 65%
+Evidence-gated paper display (VTI / VXUS / BND / SGOV / ADBE): 30% / 5% / 0% / 65% / 0%
+Committee action: defer funded investment; permit zero-capital research; revise before decision use.
+
+Decision effect: the 7.12% valuation margin fails the assumed 20% gate, and the unclear evidence result also blocks the direct ADBE paper candidate. No funded trade or sell order is recommended. The displayed ETF-only mix remains unchanged. The screenshots do not show the WACC control; the 12% setting is recorded from the user's report.
