@@ -8,12 +8,18 @@ AI announcement: Codex assisted with development, analysis, testing and drafting
 
 ## Run
 
-Requires Python 3.10 or newer. From the repository root, install the app dependencies and start the web app:
+Requires Python 3.10 or newer. From the repository root, create and activate a virtual environment, then install the app dependencies and start the web app. This avoids system-Python restrictions such as PEP 668 on recent Linux distributions.
+
+macOS or Linux:
 
 ```sh
-python3 -m pip install -r Capstone/requirements.txt
-streamlit run Capstone/app.py
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r Capstone/requirements.txt
+python -m streamlit run Capstone/app.py
 ```
+
+Windows PowerShell: replace the activation command above with `.venv\\Scripts\\Activate.ps1`.
 
 The app offers a Purdue GenAI Studio API route. Create a local key in the app or set `GENAI_API_KEY` in the shell; never commit a real key. If the API is unavailable, use the manual-output route and preserve the exact prompt, output, and guard/human-validation result in the validation record. The API model ID is editable and must be recorded as returned. The repository includes this app folder alongside `Project 1` and `Project 2`.
 
