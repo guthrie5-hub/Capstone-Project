@@ -15,10 +15,17 @@
 | Decision memo | [Committee memo](https://github.com/guthrie5-hub/Capstone-Project/blob/main/docs/decision-memo.md) | Recommendation, evidence, limitations, conditions, and committee ask. |
 | Validation and AI-use record | [Validation record](https://github.com/guthrie5-hub/Capstone-Project/blob/main/docs/validation-and-ai-use.md) | Locked prediction, observed sensitivity, AI result, source challenge, partner cold-run details, and limitations. Exact generated prompt was not retained. |
 | AI component note | [AI component and guardrail status](https://github.com/guthrie5-hub/Capstone-Project/blob/main/Capstone/ai-component.md) | Documents purpose, model access, guard, and human review. |
-| Video 1 | [Research evolution and AI-output check](https://www.youtube.com/watch?v=OlFWm7yCZqI) · [corrected text transcript](https://github.com/guthrie5-hub/Capstone-Project/blob/main/docs/transcript-video-1.txt) | 3:13; public link opened without sign-in. Index: 0:01 disclosure; 0:21 recommendation and scope; 0:44 source correction and AI check; 1:49 locked changed-input result; 2:49 conclusion and limits. |
-| Video 2 | [Technical walkthrough](https://www.youtube.com/watch?v=ovQTwfxjGD4) · [corrected text transcript](https://github.com/guthrie5-hub/Capstone-Project/blob/main/docs/transcript-video-2.txt) | 4:10; public link opened without sign-in. Index: 0:02 disclosure; 0:21 architecture; 0:39 valuation gate; 1:04 portfolio results; 1:52 AI evidence gate; 2:30 12% sensitivity; 3:14 partner reproducibility; 3:54 limitations. |
-| Video 3 | [Investment-committee presentation](https://www.youtube.com/watch?v=pWNoOi4Xz-w) · [corrected text transcript](https://github.com/guthrie5-hub/Capstone-Project/blob/main/docs/transcript-video-3.txt) | 3:28; public link opened without sign-in. Index: 0:00 disclosure; 0:29 committee action; 0:48 ETF results; 1:26 valuation screen; 1:51 evidence check; 2:32 13% stress and 12% sensitivity; 3:03 conditions and ask. |
+| Video 1 — **Capstone Video 1** | [YouTube](https://www.youtube.com/watch?v=OlFWm7yCZqI) · [corrected text transcript](https://github.com/guthrie5-hub/Capstone-Project/blob/main/docs/transcript-video-1.txt) | 3:13; link opens logged out. Player reports captions unavailable. Index: 0:01 disclosure; 0:21 recommendation and scope; 0:44 source correction and AI check; 1:49 locked changed-input result; 2:49 conclusion and limits. |
+| Video 2 — **Capstone Video 2** | [YouTube](https://www.youtube.com/watch?v=ovQTwfxjGD4) · [corrected text transcript](https://github.com/guthrie5-hub/Capstone-Project/blob/main/docs/transcript-video-2.txt) | 4:10; link opens logged out. Player reports captions unavailable. Index: 0:02 disclosure; 0:21 architecture; 0:39 valuation gate; 1:04 portfolio results; 1:52 AI evidence gate; 2:30 12% sensitivity; 3:14 partner reproducibility; 3:54 limitations. |
+| Video 3 — **Capstone Video 3** | [YouTube](https://www.youtube.com/watch?v=pWNoOi4Xz-w) · [corrected text transcript](https://github.com/guthrie5-hub/Capstone-Project/blob/main/docs/transcript-video-3.txt) | 3:28; link opens logged out; player reports captions unavailable. The opening frame shows Slide 12 of 13 in the slide deck, not the live app required by the assignment. Index: 0:00 disclosure; 0:29 committee action; 0:48 ETF results; 1:26 valuation screen; 1:51 evidence check; 2:32 13% stress and 12% sensitivity; 3:03 conditions and ask. |
 | Optional project summary | [Launch post](https://github.com/guthrie5-hub/Capstone-Project/blob/main/docs/launch-post.md) | About 800 words; not a separate publication. |
+
+## Submission-readiness items
+
+The repository files are committed, but these video requirements are not yet verified as complete:
+
+- [ ] Add/enable corrected captions for Videos 1–3. Each logged-out player currently reports captions unavailable. The text transcript files are in the repository, but the assignment also asks for YouTube transcripts/captions enabled.
+- [ ] Re-record or replace Video 3 so it opens with the live app running. Its current opening frame shows a browser displaying Slide 12 of 13.
 
 ## Frozen-file checklist
 
